@@ -1,0 +1,49 @@
+{
+  "attributes": {},
+  "ended_at": "2026-12-11T11:12:34.836244+00:00",
+  "finalized": true,
+  "id": "840b621d-bc59-4d80-b77d-2ec4f10b72bc",
+  "interactions": [
+    {
+      "attributes": {},
+      "id": "60283306-42d0-4f8b-b109-cbf90757547d",
+      "kind": "tool",
+      "match_key": "tool:echo:7e37daca5d77dd96d278099ba0d9fc20854669b232df79f3d802881699e3af92",
+      "name": "echo",
+      "recorded_at": "2026-12-11T11:12:34.836213+00:00",
+      "redacted": false,
+      "redaction_markers": [],
+      "request": {
+        "args": [],
+        "kwargs": {
+          "text": "hi"
+        }
+      },
+      "response": "HI",
+      "schema_version": 1,
+      "span_id": "954d8640-b4b4-4956-8262-06a9daad50fc"
+    }
+  ],
+  "name": "replay-regression-demo",
+  "schema_version": 1,
+  "spans": [
+    {
+      "attributes": {},
+      "ended_at": "2026-12-11T11:12:34.836231+00:00",
+      "error": null,
+      "events": [],
+      "finalized": true,
+      "id": "954d8640-b4b4-4956-8262-06a9daad50fc",
+      "input": null,
+      "kind": "custom",
+      "name": "work",
+      "output": null,
+      "parent_span_id": null,
+      "started_at": "2026-12-11T11:12:34.835995+00:00",
+      "status": "ok",
+      "trace_id": "840b621d-bc59-4d80-b77d-2ec4f10b72bc"
+    }
+  ],
+  "started_at": "2026-12-11T11:12:34.835946+00:00",
+  "status": "ok"
+}
