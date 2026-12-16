@@ -50,13 +50,13 @@ dev = [
   "mypy>=1.14",
   "pre-commit>=4.0",
   "mkdocs>=1.6",
-  "mkdocs-material>=9.5",
+  "mkdocs-material>=9.8.2",
   "build>=1.2",
   "twine>=5.0",
 ]
 docs = [
   "mkdocs>=1.6",
-  "mkdocs-material>=9.5",
+  "mkdocs-material>=9.8.2",
 ]
 openai = [
   "openai>=1.40.0",
