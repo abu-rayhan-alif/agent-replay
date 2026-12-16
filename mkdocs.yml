@@ -1,0 +1,63 @@
+site_name: AgentReplay
+site_description: Record. Replay. Debug. Test your AI agents.
+site_url: https://agentreplay.readthedocs.io
+repo_url: https://github.com/abu-rayhan-alif/agent-replay
+repo_name: abu-rayhan-alif/agent-replay
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Quickstart: quickstart.md
+  - Workflow: workflow.md
+  - Instrumentation: instrumentation.md
+  - Replay: replay.md
+  - Debugging: debugging.md
+  - Evaluation: evaluation.md
+  - Regression: regression.md
+  - CLI: cli.md
+  - Integrations: integrations.md
+  - API: api.md
+  - Architecture: architecture.md
+  - Schema: schema.md
+  - Security: security.md
+  - Versioning: versioning.md
+  - Publishing: publishing.md
+  - Contributing: contributing.md
+  - FAQ: faq.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
