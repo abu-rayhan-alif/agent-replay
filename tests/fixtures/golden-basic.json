@@ -1,0 +1,51 @@
+{
+  "attributes": {
+    "fixture": true
+  },
+  "ended_at": "2026-01-01T00:00:01+00:00",
+  "finalized": true,
+  "id": "00000000-0000-4000-8000-000000000001",
+  "interactions": [
+    {
+      "attributes": {},
+      "id": "00000000-0000-4000-8000-000000000011",
+      "kind": "tool",
+      "match_key": "tool:echo:7e37daca5d77dd96d278099ba0d9fc20854669b232df79f3d802881699e3af92",
+      "name": "echo",
+      "recorded_at": "2026-01-01T00:00:01+00:00",
+      "redacted": false,
+      "redaction_markers": [],
+      "request": {
+        "args": [],
+        "kwargs": {
+          "text": "hi"
+        }
+      },
+      "response": "hi",
+      "schema_version": 1,
+      "span_id": "00000000-0000-4000-8000-000000000021"
+    }
+  ],
+  "name": "golden-basic",
+  "schema_version": 1,
+  "spans": [
+    {
+      "attributes": {},
+      "ended_at": "2026-01-01T00:00:01+00:00",
+      "error": null,
+      "events": [],
+      "finalized": true,
+      "id": "00000000-0000-4000-8000-000000000021",
+      "input": null,
+      "kind": "custom",
+      "name": "work",
+      "output": null,
+      "parent_span_id": null,
+      "started_at": "2026-01-01T00:00:00+00:00",
+      "status": "ok",
+      "trace_id": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "started_at": "2026-01-01T00:00:00+00:00",
+  "status": "ok"
+}
