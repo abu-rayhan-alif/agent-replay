@@ -52,7 +52,12 @@ jobs:
         run: mypy src
 
       - name: Pytest with coverage
-        run: pytest --cov=agentreplay --cov-report=xml --cov-report=term-missing --cov-fail-under=70
+        # coverage run starts before pytest loads the agentreplay plugin entry
+        # point, so the package is measured (pytest --cov alone under-reports).
+        run: |
+          python -m coverage run -m pytest
+          python -m coverage xml
+          python -m coverage report --fail-under=70 --show-missing
 
       - name: Upload coverage artifact
         if: matrix.python-version == '3.11'

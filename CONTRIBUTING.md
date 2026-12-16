@@ -101,7 +101,8 @@ Local commands should match CI:
 ruff check src tests
 ruff format --check src tests
 mypy src
-pytest --cov=agentreplay --cov-report=term-missing --cov-fail-under=70
+python -m coverage run -m pytest
+python -m coverage report --fail-under=70 --show-missing
 python -m build && twine check dist/*
 ```
 

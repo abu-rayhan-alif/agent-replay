@@ -105,7 +105,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Local quality gates:
 ruff check src tests
 ruff format --check src tests
 mypy src tests
-pytest --cov=agentreplay --cov-fail-under=70
+python -m coverage run -m pytest
+python -m coverage report --fail-under=70
 ```
 
 ## License
