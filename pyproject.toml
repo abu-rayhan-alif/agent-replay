@@ -59,7 +59,7 @@ docs = [
   "mkdocs-material>=9.5",
 ]
 openai = [
-  "openai>=1.40.0",
+  "openai>=3.68.0",
 ]
 # Declared for future AR-113; adapter not shipped yet.
 langchain = [
