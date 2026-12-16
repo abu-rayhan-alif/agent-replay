@@ -55,13 +55,13 @@ def pytest_configure(config: pytest.Config) -> None:
     )
 
 
-@pytest.fixture  # type: ignore[misc]
+@pytest.fixture  # type: ignore
 def agentreplay_update_goldens(pytestconfig: pytest.Config) -> bool:
     """True only when ``--agentreplay-update-goldens`` was passed."""
     return bool(pytestconfig.getoption("--agentreplay-update-goldens"))
 
 
-@pytest.fixture  # type: ignore[misc]
+@pytest.fixture  # type: ignore
 def agentreplay_fixture_root(
     pytestconfig: pytest.Config, tmp_path_factory: pytest.TempPathFactory
 ) -> Path:
@@ -76,7 +76,7 @@ def agentreplay_fixture_root(
     return Path(tmp_path_factory.mktemp("agentreplay-fixtures"))
 
 
-@pytest.fixture  # type: ignore[misc]
+@pytest.fixture  # type: ignore
 def agentreplay_config(tmp_path: Path) -> AgentReplayConfig:
     """Isolated local-first config with redaction on and live replay off."""
     return AgentReplayConfig(
@@ -88,13 +88,13 @@ def agentreplay_config(tmp_path: Path) -> AgentReplayConfig:
     )
 
 
-@pytest.fixture  # type: ignore[misc]
+@pytest.fixture  # type: ignore
 def agentreplay_storage() -> InMemoryStorage:
     """Ephemeral in-memory storage for unit/regression tests."""
     return InMemoryStorage()
 
 
-@pytest.fixture  # type: ignore[misc]
+@pytest.fixture  # type: ignore
 def load_agentreplay_fixture(
     agentreplay_fixture_root: Path,
 ) -> Iterator[Callable[[str], Trace]]:
@@ -106,7 +106,7 @@ def load_agentreplay_fixture(
     yield _load
 
 
-@pytest.fixture  # type: ignore[misc]
+@pytest.fixture  # type: ignore
 def save_agentreplay_fixture(
     agentreplay_fixture_root: Path,
     agentreplay_update_goldens: bool,

@@ -19,12 +19,12 @@ app = typer.Typer(
 )
 
 
-@app.callback()  # type: ignore[misc]
+@app.callback()  # type: ignore
 def _root() -> None:
     """Record. Replay. Debug. Test your AI agents."""
 
 
-@app.command("version")  # type: ignore[misc]
+@app.command("version")  # type: ignore
 def version() -> None:
     """Print the installed AgentReplay version."""
     typer.echo(__version__)
