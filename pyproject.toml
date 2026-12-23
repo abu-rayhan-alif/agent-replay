@@ -63,7 +63,7 @@ openai = [
 ]
 # Declared for future AR-113; adapter not shipped yet.
 langchain = [
-  "langchain-core>=0.2.0",
+  "langchain-core>=1.9.5",
 ]
 
 [project.urls]
